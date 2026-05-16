@@ -1,0 +1,11 @@
+{
+  "name": "catholic-relic-database",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A polished React prototype for a modern Catholic relic archive.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Catholic Relic Database is a modern archive of saints, relics, shrines, feast days, and sacred history."
+    />
+    <title>Catholic Relic Database</title>
+    <script>
+      if (window.location.protocol === "file:") {
+        document.documentElement.classList.add("opened-as-file");
+      }
+    </script>
+    <style>
+      #file-open-help {
+        display: none;
+      }
+      html.opened-as-file body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #f8f4ec;
+        color: #20242a;
+        font-family: Inter, system-ui, sans-serif;
+      }
+      html.opened-as-file .skip-link,
+      html.opened-as-file #root {
+        display: none;
+      }
+      html.opened-as-file #file-open-help {
+        width: min(calc(100% - 32px), 680px);
+        display: grid;
+        gap: 14px;
+        border: 1px solid rgba(198, 161, 91, 0.45);
+        border-radius: 24px;
+        background: #fffdf8;
+        box-shadow: 0 24px 55px rgba(11, 19, 32, 0.12);
+        padding: 32px;
+      }
+      html.opened-as-file #file-open-help h1 {
+        margin: 0;
+        color: #6b1e2d;
+        font-family: Georgia, serif;
+        font-size: 2.4rem;
+        line-height: 1.05;
+      }
+      html.opened-as-file #file-open-help p {
+        margin: 0;
+        color: #6f675c;
+        line-height: 1.6;
+      }
+      html.opened-as-file #file-open-help a {
+        width: max-content;
+        border-radius: 999px;
+        background: #6b1e2d;
+        color: #fffdf8;
+        padding: 12px 18px;
+        font-weight: 800;
+        text-decoration: none;
+      }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://esm.sh/react@18.3.1",
+          "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+          "htm": "https://esm.sh/htm@3.1.1",
+          "lucide-react": "https://esm.sh/lucide-react@0.468.0?external=react"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="root"></div>
+    <section id="file-open-help" aria-live="polite">
+      <h1>Open the local website server</h1>
+      <p>
+        This prototype is a React app and needs to be viewed through the local server, not as a raw file.
+        The app is available at:
+      </p>
+      <a href="http://localhost:4173/">Open Catholic Relic Database</a>
+    </section>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
